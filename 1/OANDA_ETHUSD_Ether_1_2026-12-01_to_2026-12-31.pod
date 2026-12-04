@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_ETHUSD_Ether_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_ETHUSD_Ether_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 2729,
+  "row_count": 4361,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 92
   },
   "last_candle": {
-    "time": 1796247120,
-    "Time": "2026-12-02T21:32:00.000000000Z",
-    "open": 1663.2,
-    "high": 1663.2,
-    "low": 1659.85,
-    "close": 1660.7,
-    "volume": 101
+    "time": 1796345520,
+    "Time": "2026-12-04T00:52:00.000000000Z",
+    "open": 1613.35,
+    "high": 1613.4,
+    "low": 1611.25,
+    "close": 1612.2,
+    "volume": 108
   },
   "csv_file": "OANDA_ETHUSD_Ether_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 2729,
+  "csv_row_count": 4361,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 92
   },
   "csv_last_candle": {
-    "time": 1796247120,
-    "Time": "2026-12-02T21:32:00.000000000Z",
-    "open": 1663.2,
-    "high": 1663.2,
-    "low": 1659.85,
-    "close": 1660.7,
-    "volume": 101
+    "time": 1796345520,
+    "Time": "2026-12-04T00:52:00.000000000Z",
+    "open": 1613.35,
+    "high": 1613.4,
+    "low": 1611.25,
+    "close": 1612.2,
+    "volume": 108
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-02T21:33:58.000000000Z",
-  "generated_at": "2026-12-02T21:33:58.000000000Z",
+  "verified_at": "2026-12-04T00:53:55.000000000Z",
+  "generated_at": "2026-12-04T00:53:55.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-01T15:43:00Z",
-        "to": "2026-12-02T21:33:00Z",
+        "from": "2026-12-02T21:27:00Z",
+        "to": "2026-12-04T00:53:00Z",
         "code": 200,
         "msg": "OK"
       }
